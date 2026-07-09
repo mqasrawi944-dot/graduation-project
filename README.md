@@ -1,17 +1,39 @@
-# hallify
+# Hallify
 
-A new Flutter project.
+## Overview
+Hallify is a mobile application developed as a graduation project for the Bachelor of Computer Science degree at Middle East University.
 
-## Getting Started
+The application provides an easy and efficient way for users to discover, compare, and reserve event halls through a modern mobile experience.
 
-This project is a starting point for a Flutter application.
+## Features
+- User registration and login
+- Browse available halls
+- Search and filter halls
+- View hall details and services
+- Hall reservation management
+- User-friendly mobile interface
 
-A few resources to get you started if this is your first Flutter project:
+## Project Objective
+The goal of Hallify is to simplify the hall booking process by providing a digital platform that connects customers with hall owners and allows reservations to be managed efficiently.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## My Role
+- Application Design
+- Mobile Application Development
+- Database Design
+- Testing and Debugging
+- User Experience Improvements
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Technologies Used
+
+- Flutter
+- Dart
+- Firebase
+- Android Studio
+  
+
+## Developer
+Mohammad Osama Alqasrawi
+
+Bachelor's Degree in Computer Science
+
+Middle East University
